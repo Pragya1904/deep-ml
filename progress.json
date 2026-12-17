@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:23:12.850Z",
+  "generated_at": "2026-12-17T20:24:42.167Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -11,6 +11,19 @@
       "path": "problems/0001-matrix-vector-dot-product",
       "first_solved_at": "2026-12-17T20:23:07.672Z",
       "last_pushed_at": "2026-12-17T20:23:07.672Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-12-17T20:24:41.173Z",
+      "last_pushed_at": "2026-12-17T20:24:41.173Z",
       "language": "python",
       "lines": 10
     }
